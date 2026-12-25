@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# Projects, settings (including your API key) and Lean scratch files
+data/
+# Downloaded by `npm run setup`
+tools/tectonic/
+# The Lean project with Mathlib (several GB; see the README)
+lean-workspace/
+*.log
